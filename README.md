@@ -19,7 +19,7 @@ Frontend developer specializing in **Vue 3 / Nuxt 4·3·2** with 4 years of comm
 | [Vestibule](https://github.com/WhoStoleMySleep/Vestibule) | Desktop focus tracker that gives distraction a price — Rust workspace of four crates, privileged helper over a Unix socket, site blocking via `/etc/hosts` and app freezing via `SIGSTOP`, 196 tests |
 | [protected-gallery](https://github.com/WhoStoleMySleep/protected-gallery) | Encrypted media vault for Android — AES-256-GCM, Android Keystore, native Kotlin module, fully offline |
 | [GitSpace](https://github.com/WhoStoleMySleep/GitSpace) | macOS app for keeping git projects in order — Tauri 2 + Nuxt 4, tokens in the Keychain, batched parallel `git status` |
-| [freel](https://github.com/WhoStoleMySleep/freel-client) | Time tracking and invoicing for freelance work, desktop and Android — Tauri 2, React 19, SQLite, transactional sync with the token kept out of JavaScript |
+| [freel](https://github.com/WhoStoleMySleep/freel-client) | Time tracking and invoicing for freelance work, desktop and Android — Tauri 2, Nuxt 4, SQLite, transactional sync with the token kept out of JavaScript |
 | [whostolemysleep.ru](https://github.com/WhoStoleMySleep/whostolemysleep-ru) | Full-stack portfolio — Nuxt 4, Drizzle ORM, Neon, Vercel ISR, built-in CMS, EN/RU |
 | [attractions42](https://github.com/WhoStoleMySleep/attractions42) | Cultural heritage landmarks of the Kemerovo region — Nuxt 4, fully prerendered, zero runtime API calls |
 
