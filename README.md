@@ -1,6 +1,10 @@
 # Hi, I'm Konstantin 👋
 
-Frontend developer specializing in **Vue 3 / Nuxt 4·3·2** with 4 years of commercial experience in fintech (SberSpasibo, Pochta Bank). Outside of work I build desktop and mobile apps on Tauri, with the systems half written in Rust.
+Frontend developer specializing in **Vue / Nuxt / TypeScript**, with commercial experience since February 2022. I build and maintain e-commerce platforms, delivery services, job boards, and city websites, working both independently and as part of a team.
+
+At **Kraft**, I've contributed to around 40 client projects, including a flower e-commerce platform serving **83+ stores across 61+ cities**. I carried out most of its frontend migration from **Nuxt 2 → 3 → 4**, with the team reviewing and testing the changes.
+
+Outside of work, I build desktop and Android applications with **Tauri 2 and Rust**, maintain open-source libraries, and use several of my own tools daily.
 
 ## Stack
 
