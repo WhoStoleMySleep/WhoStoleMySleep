@@ -14,7 +14,7 @@ Outside of work, I build desktop and Android applications with **Tauri 2 and Rus
 **Backend:** PHP · Laravel · Orchid · Nitro · Node.js · REST API · PostgreSQL · MySQL  
 **Systems:** Rust · Tauri 2 · SQLite · Kotlin (Android)  
 **Tooling:** Vite · Webpack · Vitest · Jest · Playwright · Cypress · Docker · CI/CD · Sentry  
-**Performance:** Core Web Vitals (LCP · INP · CLS) · SSR · SSG · ISR · SPA · code splitting · lazy loading
+**Performance:** Core Web Vitals (LCP · INP · CLS) · SSR · SSG · ISR · SPA · code splitting · lazy loading 
 **Also used in personal projects:** React · Next.js · Zustand · Redux · NestJS · Express · GraphQL · WebSocket · Prisma
 
 ## Applications
