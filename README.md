@@ -29,7 +29,7 @@ Outside of work, I build desktop and Android applications with **Tauri 2 and Rus
 | [whostolemysleep.ru](https://github.com/WhoStoleMySleep/whostolemysleep-ru) | Full-stack portfolio — Nuxt 4, Drizzle ORM, Neon, Vercel ISR, built-in CMS, EN/RU |
 | [attractions42](https://github.com/WhoStoleMySleep/attractions42) | Cultural heritage landmarks of the Kemerovo region — Nuxt 4, fully prerendered, zero runtime API calls |
 
-More projects, including commercial work: [whostolemysleep.com/en/projects](https://whostolemysleep.ru/en/projects).
+More projects, including commercial work: [whostolemysleep.com/en/projects](https://whostolemysleep.com/en/projects).
 
 ## Libraries & tooling
 
