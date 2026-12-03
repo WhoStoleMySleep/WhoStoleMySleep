@@ -39,6 +39,6 @@ Outside of work, I build desktop and Android applications with **Tauri 2 and Rus
 
 ## Contact
 
-- **Website:** [whostolemysleep.ru](https://whostolemysleep.com)
+- **Website:** [whostolemysleep.com](https://whostolemysleep.com)
 - **Telegram:** [@WhoStoleMySleepDev](https://t.me/WhoStoleMySleepDev)
 - **Email:** whostolemysleep@gmail.com
