@@ -1,6 +1,6 @@
 # Hi, I'm Konstantin 👋
 
-Frontend developer specializing in **Vue / Nuxt / TypeScript**, with commercial experience since February 2022. I build and maintain e-commerce platforms, delivery services, job boards, and city websites, working both independently and as part of a team.
+Frontend developer with commercial full-stack experience since February 2022. My main stack is **Vue / Nuxt / TypeScript**. I also work with **PHP / Laravel**, server-side logic in **Nitro**, and integrations between services. I build and maintain e-commerce platforms, delivery services, job boards, and city websites, working both independently and as part of a team.
 
 At **Kraft**, I've contributed to around 40 client projects, including a flower e-commerce platform serving **83+ stores across 61+ cities**. I carried out most of its frontend migration from **Nuxt 2 -> 3 -> 4**, with the team reviewing and testing the changes.
 
@@ -8,13 +8,14 @@ Outside of work, I build desktop and Android applications with **Tauri 2 and Rus
 
 ## Stack
 
-**Core:** TypeScript · JavaScript · Vue 3 · Nuxt 4/3/2 · React · Next.js  
-**State & Data:** Pinia · TanStack Query · Vuex · Zustand · Redux  
+**Core:** TypeScript · JavaScript · Vue 2/3 · Nuxt 2/3/4
+**State & Data:** Pinia · TanStack Query · Vuex  
 **UI:** Tailwind CSS · SCSS/SASS · CSS Modules · Shadcn/ui  
-**Backend:** Node.js · NestJS · Express · REST API · GraphQL · WebSocket · PostgreSQL · Prisma  
+**Backend:** PHP · Laravel · Orchid · Nitro · Node.js · REST API · PostgreSQL · MySQL  
 **Systems:** Rust · Tauri 2 · SQLite · Kotlin (Android)  
 **Tooling:** Vite · Webpack · Vitest · Jest · Playwright · Cypress · Docker · CI/CD · Sentry  
 **Performance:** Core Web Vitals (LCP · INP · CLS) · SSR · SSG · ISR · SPA · code splitting · lazy loading
+**Also used in personal projects:** React · Next.js · Zustand · Redux · NestJS · Express · GraphQL · WebSocket · Prisma
 
 ## Applications
 
@@ -27,6 +28,8 @@ Outside of work, I build desktop and Android applications with **Tauri 2 and Rus
 | [freel](https://github.com/WhoStoleMySleep/freel-client) | Time tracking and invoicing for freelance work, desktop and Android — Tauri 2, Nuxt 4, SQLite, transactional sync with the token kept out of JavaScript |
 | [whostolemysleep.ru](https://github.com/WhoStoleMySleep/whostolemysleep-ru) | Full-stack portfolio — Nuxt 4, Drizzle ORM, Neon, Vercel ISR, built-in CMS, EN/RU |
 | [attractions42](https://github.com/WhoStoleMySleep/attractions42) | Cultural heritage landmarks of the Kemerovo region — Nuxt 4, fully prerendered, zero runtime API calls |
+
+More projects, including commercial work: [whostolemysleep.ru/en/projects](https://whostolemysleep.ru/en/projects).
 
 ## Libraries & tooling
 
