@@ -1,6 +1,6 @@
 # Hi, I'm Konstantin 👋
 
-Frontend developer with commercial full-stack experience since February 2022. My main stack is **Vue / Nuxt / TypeScript**. I also work with **PHP / Laravel**, server-side logic in **Nitro**, and integrations between services. I build and maintain e-commerce platforms, delivery services, job boards, and city websites, working both independently and as part of a team.
+Fullstack developer with commercial experience since February 2021. My main stack is **Vue / Nuxt / TypeScript / PHP / Laravel**. Server-side logic in **Nitro**, and integrations between services. I build and maintain e-commerce platforms, delivery services, job boards, and city websites, working both independently and as part of a team.
 
 At **Kraft**, I've contributed to around 40 client projects, including a flower e-commerce platform serving **83+ stores across 61+ cities**. I carried out most of its frontend migration from **Nuxt 2 -> 3 -> 4**, with the team reviewing and testing the changes.
 
